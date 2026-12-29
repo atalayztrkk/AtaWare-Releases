@@ -1,0 +1,16 @@
+Copyright (c) 2026 AtaWare. Tüm Hakları Saklıdır / All Rights Reserved.
+
+Bu yazılım ve ilişkili tüm kaynak kodları, tasarımlar, ikonlar, metinler ve belgeler
+(topluca "Yazılım") telif hakkı ile korunmaktadır ve münhasır mülkiyeti hak sahibine aittir.
+
+Hak sahibinin önceden alınmış açık ve yazılı izni olmaksızın aşağıdakilerin yapılması
+KESİNLİKLE YASAKTIR:
+- Yazılımı veya herhangi bir bölümünü kopyalamak, çoğaltmak veya yeniden dağıtmak.
+- Yazılımı değiştirmek, uyarlamak, türev çalışmalar oluşturmak veya başka projelere dahil etmek.
+- Yazılımı ticari amaçla satmak, kiralamak, alt lisanslamak veya yayınlamak.
+- Kaynak koduna yönelik tersine mühendislik, kaynak koda dönüştürme (decompile) veya
+  parçalama işlemleri yapmak (yasaların açıkça izin verdiği ölçü dışında).
+
+Yalnızca hak sahibinin resmi sürüm kanallarından (Releases) indirilen derlenmiş sürüm,
+son kullanıcı tarafından kişisel ve ticari olmayan kullanım amacıyla "OLDUĞU GİBİ"
+(hiçbir açık veya zımni garanti verilmeksizin) çalıştırılabilir.
