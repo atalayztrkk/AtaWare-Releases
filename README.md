@@ -2,7 +2,7 @@
 
 **Windows 10/11 için hafif, reklam ve telemetri içermeyen sistem izleme, fan kontrolü, optimizasyon ve birleşik kontrol merkezi.**
 
-[![Sürüm](https://img.shields.io/badge/sürüm-v1.0.0-ED6B0E?style=flat-square)](https://github.com/atalayztrkk/AtaWare-Releases/releases/latest)
+[![Sürüm](https://img.shields.io/github/v/release/atalayztrkk/AtaWare-Releases?label=s%C3%BCr%C3%BCm&color=ED6B0E&style=flat-square)](https://github.com/atalayztrkk/AtaWare-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-190D09?style=flat-square)](https://github.com/atalayztrkk/AtaWare-Releases/releases/latest)
 [![Gizlilik](https://img.shields.io/badge/telemetri-SIFIR-5E9E75?style=flat-square)](#gizlilik-ve-güvenlik)
 [![Lisans](https://img.shields.io/badge/lisans-Tüm%20Hakları%20Saklıdır-C94A38?style=flat-square)](LICENSE)
