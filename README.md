@@ -48,7 +48,7 @@ GitHub hesabı açman gerekmez. Programı yalnız bu sayfadan indir.
 - İnternete yalnız güncelleme denetimi (GitHub) ve senin başlattığın hız, gecikme ve DNS testleri için çıkar.
 - Güncellemeler dijital imzayla doğrulanır; imzası tutmayan paket kurulmaz.
 - Program kapanınca kasa fanları anakartın kendi ayarına döner.
-- Kaynak kodu kapalıdır; bunu baştan bilmeni isteriz. Programı yalnız bu sayfadan indir.
+- Kaynak kodu kapalıdır; bunu baştan bilmeni isteriz.
 
 ## ❓ Sık sorulanlar
 
